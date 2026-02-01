@@ -1,7 +1,7 @@
 #ifndef GPIO_H
 #define GPIO_H
 
-#include "Hw_GPIO.h"
+#include "HAL_GPIO.h"
 
 #define GPIO (001)
 
@@ -18,8 +18,8 @@ enum mode {
 };
 
 /* Function prototypes */
-void GPIO_init(enum gpio_port port, int pin);
-void GPIO_setPin(enum gpio_port port, int pin);
-void GPIO_clearPin(enum gpio_port port, int pin);
+void GPIO_init(enum gpio_port port, int pin, enum mode selectedMode);
+void GPIO_setPin((enum gpio_port port, int pin));
+void GPIO_clearPin((enum gpio_port port, int pin));
 
 #endif /* GPIO_H */
